@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Balayage Hair Salon NYC | Honey Bliss Salon</title>
+<meta name="description" content="Honey Bliss Salon offers premier balayage, ombre balayage, highlights, and color correction services in Upper East Side, Manhattan, NYC."/>
+<link rel="canonical" href="http://www.honeyblisssalon.com/"/>
+<meta property="og:title" content="Balayage Hair Salon NYC | Honey Bliss Salon"/>
+<meta property="og:description" content="Premier balayage hair color, highlights, and color correction in Upper East Side, Manhattan, NYC."/>
+<meta property="og:url" content="http://www.honeyblisssalon.com/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:image" content="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_1_hair_salon_new_york.jpg"/>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HairSalon",
+      "name": "Honey Bliss Salon",
+      "url": "http://www.honeyblisssalon.com/",
+      "telephone": "+19292141826",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "128 E 84th St",
+        "addressLocality": "New York",
+        "addressRegion": "NY",
+        "postalCode": "10028",
+        "addressCountry": "US"
+      },
+      "image": "https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_1_hair_salon_new_york.jpg",
+      "priceRange": "$$$",
+      "areaServed": "New York, NY",
+      "openingHours": "Mo-Su 07:00-22:00"
+    },
+    {
+      "@type": "Service",
+      "name": "Balayage Hair Color",
+      "description": "Hand-painted balayage and ombre balayage creating a natural, sun-kissed glow."
+    },
+    {
+      "@type": "Service",
+      "name": "Highlights",
+      "description": "Precision highlights weaving dimension and brightness into hair."
+    },
+    {
+      "@type": "Service",
+      "name": "Color Correction",
+      "description": "Expert correction of damaged or uneven prior coloring."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is balayage?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Balayage is a hand-painted hair coloring technique that creates a soft, natural, sun-kissed look with seamless graduation from roots to ends."}
+        },
+        {
+          "@type": "Question",
+          "name": "How long does balayage take?",
+          "acceptedAnswer": {"@type": "Answer", "text": "A full balayage service typically takes between two and four hours depending on hair length, density, and the complexity of the desired look."}
+        },
+        {
+          "@type": "Question",
+          "name": "How often should I touch up my balayage?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Balayage is designed to grow out naturally, so most clients only need a touch up every three to four months."}
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer color correction?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. Our colorists specialize in correcting damaged or uneven color from previous services and restoring healthy, natural-looking results."}
+        },
+        {
+          "@type": "Question",
+          "name": "Where is Honey Bliss Salon located?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Our salon is located at 128 E 84th St, New York, NY 10028, in the Upper East Side of Manhattan."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Calibri',Calibri,sans-serif;font-weight:400;color:#2c2c2c;background:#fff;font-size:16px;line-height:1.7}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+
+:root{
+  --navy:#4a2f18;
+  --teal:#b8720f;
+  --gold:#f0a500;
+  --light:#fdf6e3;
+  --mid:#f5e2b8;
+  --text:#2c2115;
+  --muted:#7a6448;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 4px 24px rgba(74,47,24,.14);
+  --shadow-lg:0 8px 40px rgba(74,47,24,.2);
+}
+
+.page{display:none}
+.page.active{display:block}
+
+header{background:var(--navy);padding:0 24px;position:sticky;top:0;z-index:1000;box-shadow:0 2px 16px rgba(0,0,0,.18)}
+.header-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.header-left{display:flex;align-items:center;gap:8px;color:#fff;font-size:15px;white-space:nowrap}
+.header-left a{color:#fff;display:flex;align-items:center;gap:7px;transition:opacity .2s}
+.header-left a:hover{opacity:.8}
+nav{display:flex;align-items:center;gap:4px}
+nav a{color:#fff;font-size:15px;padding:8px 14px;border-radius:8px;transition:background .2s;font-weight:400;white-space:nowrap}
+nav a:hover,nav a.active{background:rgba(255,255,255,.15)}
+.header-right{display:flex;align-items:center;gap:12px}
+.logo-wrap{display:flex;align-items:center;gap:10px}
+.logo-wrap img{height:48px;width:48px;object-fit:contain;background:#fff;border-radius:50%;padding:3px;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.brand-name{color:#fff;font-size:14px;font-weight:700;line-height:1.2;max-width:150px}
+.btn-book{background:linear-gradient(135deg,var(--gold),#d68a00);color:#fff;font-family:Calibri,sans-serif;font-size:14px;font-weight:700;padding:9px 18px;border-radius:24px;border:none;cursor:pointer;white-space:nowrap;box-shadow:0 2px 10px rgba(240,165,0,.35);transition:transform .2s,box-shadow .2s}
+.btn-book:hover{transform:translateY(-1px);box-shadow:0 4px 16px rgba(240,165,0,.45)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:6px;background:none;border:none}
+.hamburger span{display:block;width:24px;height:2px;background:#fff;border-radius:2px;transition:.3s}
+
+.hero{background:linear-gradient(135deg,var(--navy) 0%,#7a4a1f 60%,var(--teal) 100%);color:#fff;padding:90px 24px 80px;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:url('https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_1_hair_salon_new_york.jpg') center/cover no-repeat;opacity:.18}
+.hero-inner{position:relative;max-width:820px;margin:0 auto}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);font-weight:700;line-height:1.2;margin-bottom:20px}
+.hero h1 span{color:var(--gold)}
+.hero p{font-size:1.15rem;font-weight:400;margin-bottom:36px;opacity:.92;max-width:640px;margin-left:auto;margin-right:auto}
+.hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn-primary{background:linear-gradient(135deg,var(--gold),#d68a00);color:#fff;font-family:Calibri,sans-serif;font-size:16px;font-weight:700;padding:14px 32px;border-radius:30px;border:none;cursor:pointer;box-shadow:0 4px 20px rgba(240,165,0,.4);transition:transform .2s,box-shadow .2s}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 6px 28px rgba(240,165,0,.5)}
+.btn-outline{background:transparent;color:#fff;font-family:Calibri,sans-serif;font-size:16px;font-weight:700;padding:13px 32px;border-radius:30px;border:2px solid rgba(255,255,255,.6);cursor:pointer;transition:background .2s,border-color .2s}
+.btn-outline:hover{background:rgba(255,255,255,.12);border-color:#fff}
+
+.section{padding:72px 24px}
+.section-alt{background:var(--light)}
+.container{max-width:1200px;margin:0 auto}
+.section-label{font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.section-title{font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:700;color:var(--navy);margin-bottom:16px;line-height:1.25}
+.section-sub{font-size:1rem;font-weight:400;color:var(--muted);max-width:600px;margin-bottom:48px}
+
+.features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.feature-card{background:#fff;border-radius:var(--radius);padding:28px 24px;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;text-align:center}
+.feature-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.feature-icon{width:52px;height:52px;background:linear-gradient(135deg,var(--navy),#7a4a1f);border-radius:12px;display:flex;align-items:center;justify-content:center;margin:0 auto 16px}
+.feature-card h3{font-size:1.1rem;font-weight:700;color:var(--navy);margin-bottom:8px}
+.feature-card p{font-size:.95rem;font-weight:400;color:var(--muted)}
+
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:28px}
+.service-card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s}
+.service-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.service-img{width:100%;height:220px;object-fit:cover;background:#f3e4cd}
+.service-body{padding:24px}
+.service-body h3{font-size:1.2rem;font-weight:700;color:var(--navy);margin-bottom:12px}
+.service-body p{font-size:.97rem;font-weight:400;color:var(--text);margin-bottom:20px}
+.btn-cta{display:inline-block;background:linear-gradient(135deg,var(--navy),#7a4a1f);color:#fff;font-family:Calibri,sans-serif;font-size:14px;font-weight:700;padding:10px 22px;border-radius:22px;border:none;cursor:pointer;transition:transform .2s,box-shadow .2s;box-shadow:0 2px 10px rgba(74,47,24,.2)}
+.btn-cta:hover{transform:translateY(-2px);box-shadow:0 4px 16px rgba(74,47,24,.3)}
+
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.about-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg)}
+.about-img img{width:100%;height:420px;object-fit:cover}
+.about-text p{font-size:1rem;font-weight:400;color:var(--text);margin-bottom:16px}
+.stats-row{display:flex;gap:24px;flex-wrap:wrap;margin-top:28px}
+.stat{text-align:center;background:var(--light);border-radius:12px;padding:18px 24px;flex:1;min-width:100px}
+.stat-num{font-size:2rem;font-weight:700;color:var(--navy)}
+.stat-label{font-size:.85rem;font-weight:400;color:var(--muted)}
+
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.gallery-grid img{width:100%;height:240px;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s}
+.gallery-grid img:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+
+.reviews-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.review-card{background:#fff;border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px}
+.review-top{display:flex;align-items:center;gap:12px}
+.review-top img{width:48px;height:48px;border-radius:50%;object-fit:cover}
+.review-top strong{color:var(--navy);font-size:.97rem}
+.review-card p{font-size:.93rem;color:var(--text)}
+.stars{color:var(--gold);font-size:.95rem;letter-spacing:2px}
+
+.faq-list{max-width:780px;margin:0 auto}
+.faq-item{background:#fff;border-radius:var(--radius);margin-bottom:14px;box-shadow:var(--shadow);overflow:hidden}
+.faq-q{padding:20px 24px;font-weight:700;color:var(--navy);cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-size:1rem;user-select:none}
+.faq-q svg{transition:transform .3s;flex-shrink:0;margin-left:12px}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .3s;padding:0 24px;font-size:.97rem;font-weight:400;color:var(--text)}
+.faq-item.open .faq-a{max-height:300px;padding:0 24px 20px}
+.faq-item.open .faq-q svg{transform:rotate(180deg)}
+
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.contact-form{background:#fff;border-radius:var(--radius);padding:36px;box-shadow:var(--shadow)}
+.contact-form h3{font-size:1.4rem;font-weight:700;color:var(--navy);margin-bottom:24px}
+.form-group{margin-bottom:18px}
+.form-group label{display:block;font-size:.9rem;font-weight:700;color:var(--navy);margin-bottom:6px}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:11px 14px;border:1.5px solid var(--mid);border-radius:9px;font-family:Calibri,sans-serif;font-size:15px;font-weight:400;color:var(--text);background:#fff;transition:border-color .2s;outline:none}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--navy)}
+.form-group textarea{resize:vertical;min-height:110px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.btn-submit{width:100%;background:linear-gradient(135deg,var(--navy),#7a4a1f);color:#fff;font-family:Calibri,sans-serif;font-size:16px;font-weight:700;padding:14px;border-radius:30px;border:none;cursor:pointer;box-shadow:0 4px 16px rgba(74,47,24,.25);transition:transform .2s,box-shadow .2s;margin-top:6px}
+.btn-submit:hover{transform:translateY(-2px);box-shadow:0 6px 24px rgba(74,47,24,.35)}
+.contact-info h3{font-size:1.4rem;font-weight:700;color:var(--navy);margin-bottom:24px}
+.contact-detail{display:flex;align-items:flex-start;gap:14px;margin-bottom:22px}
+.contact-detail-icon{width:42px;height:42px;background:linear-gradient(135deg,var(--navy),#7a4a1f);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.contact-detail-text strong{display:block;font-size:.85rem;font-weight:700;color:var(--navy);margin-bottom:2px}
+.contact-detail-text span,.contact-detail-text a{font-size:.97rem;font-weight:400;color:var(--text)}
+.contact-detail-text a:hover{color:var(--navy)}
+.map-wrap{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);margin-top:28px}
+.map-wrap iframe{width:100%;height:300px;display:block;border:0}
+
+.cta-banner{background:linear-gradient(135deg,var(--navy),#7a4a1f);color:#fff;text-align:center;padding:64px 24px}
+.cta-banner h2{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:700;margin-bottom:14px}
+.cta-banner p{font-size:1rem;font-weight:400;margin-bottom:32px;opacity:.9;max-width:540px;margin-left:auto;margin-right:auto}
+
+footer{background:#2e1c0e;color:#f0dcb8;padding:56px 24px 24px}
+.footer-inner{max-width:1200px;margin:0 auto}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:40px;margin-bottom:40px}
+.footer-logo{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.footer-logo img{height:48px;width:48px;object-fit:contain;background:#fff;border-radius:50%;padding:3px;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.footer-logo span{font-size:14px;font-weight:700;color:#fff;line-height:1.2}
+.footer-desc{font-size:.93rem;font-weight:400;line-height:1.7;margin-bottom:0}
+.footer-col h4{font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#fff;margin-bottom:16px}
+.footer-col ul{list-style:none}
+.footer-col ul li{margin-bottom:10px}
+.footer-col ul li a{font-size:.93rem;font-weight:400;color:#d8b789;transition:color .2s}
+.footer-col ul li a:hover{color:#fff}
+.footer-contact-item{display:flex;align-items:flex-start;gap:10px;margin-bottom:12px}
+.footer-contact-item svg{flex-shrink:0;margin-top:2px}
+.footer-contact-item span,.footer-contact-item a{font-size:.92rem;font-weight:400;color:#d8b789}
+.footer-contact-item a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:gap;gap:12px}
+.footer-bottom p{font-size:.88rem;font-weight:400;color:#a88a5f}
+
+.fab-call{position:fixed;bottom:28px;right:28px;z-index:999;width:58px;height:58px;border-radius:50%;background:linear-gradient(135deg,var(--teal),#7a4a1f);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(74,47,24,.5);transition:transform .2s,box-shadow .2s}
+.fab-call:hover{transform:scale(1.1);box-shadow:0 6px 28px rgba(74,47,24,.6)}
+
+@media(max-width:900px){.about-grid{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){
+  .header-inner{flex-wrap:wrap;height:auto;padding:12px 0;gap:10px}
+  .header-left{font-size:13px}
+  nav{display:none;width:100%;flex-direction:column;align-items:flex-start;gap:2px;padding:8px 0}
+  nav.open{display:flex}
+  nav a{width:100%;padding:10px 12px}
+  .hamburger{display:flex}
+  .header-right{gap:8px}
+  .brand-name{font-size:12px;max-width:100px}
+  .btn-book{padding:8px 14px;font-size:13px}
+  .form-row{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="header-left">
+      <a href="tel:+19292141826" aria-label="Call us">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.81 19.79 19.79 0 01.18 2.18 2 2 0 012.18 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.18 6.18l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        929-214-1826
+      </a>
+    </div>
+    <nav id="mainNav">
+      <a href="#home" class="nav-link active" onclick="showPage('home')">Home</a>
+      <a href="#about" class="nav-link" onclick="showPage('about')">About</a>
+      <a href="#services" class="nav-link" onclick="showPage('services')">Services</a>
+      <a href="#contact" class="nav-link" onclick="showPage('contact')">Contact</a>
+    </nav>
+    <div class="header-right">
+      <div class="logo-wrap">
+        <img src="https://hosting.photobucket.com/bd50ea17-3fa8-46d4-93ac-fe508a7a9206/14a44396-fe04-4fac-9878-a549da974da0.jpg?width=200&height=200&fit=bounds&agent-check=true" alt="Honey Bliss Salon Logo"/>
+      </div>
+      <button class="btn-book" onclick="showPage('contact')">Book Appointment</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<a href="tel:+19292141826" class="fab-call" aria-label="Call Honey Bliss Salon">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.81 19.79 19.79 0 01.18 2.18 2 2 0 012.18 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.18 6.18l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+</a>
+
+<!-- HOME -->
+<div id="page-home" class="page active">
+
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="section-label" style="color:var(--gold)">Upper East Side's Premier Balayage Specialists</p>
+      <h1>Stunning <span>Balayage</span> Hair Color in Manhattan, NYC</h1>
+      <p>Honey Bliss Salon specializes in hand-painted balayage, ombre balayage, and sun-kissed color designed to complement your unique features and enhance your natural beauty.</p>
+      <div class="hero-btns">
+        <button class="btn-primary" onclick="showPage('contact')">Book Your Appointment</button>
+        <button class="btn-outline" onclick="showPage('services')">Explore Services</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <p class="section-label">Why Choose Us</p>
+      <h2 class="section-title">Manhattan's Trusted Balayage Salon</h2>
+      <p class="section-sub">Years of experience and an eye for detail make us the go-to balayage specialists in Upper East Side, Manhattan.</p>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon"><svg width="26" height="26" fill="none" stroke="#fff" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+          <h3>Balayage Specialists</h3>
+          <p>We focus on the art of balayage, mastering hand-painted techniques for a natural, sun-kissed glow.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><svg width="26" height="26" fill="none" stroke="#fff" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <h3>Experienced Colorists</h3>
+          <p>Our talented stylists use the latest techniques and high-quality products for beautiful results.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><svg width="26" height="26" fill="none" stroke="#fff" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h3>Personalized Service</h3>
+          <p>We work closely with every client to create a custom balayage style suited to their preferences.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><svg width="26" height="26" fill="none" stroke="#fff" stroke-width="2" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+          <h3>Color Correction</h3>
+          <p>Expert correction of damaged or uneven prior color, restoring health and natural-looking tone.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><svg width="26" height="26" fill="none" stroke="#fff" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93A10 10 0 105 19.07"/><path d="M12 2v2M12 20v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M2 12h2M20 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg></div>
+          <h3>Full Hair Care Menu</h3>
+          <p>Highlights, keratin treatments, extensions, gloss and toner, blowouts, haircuts, and more.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><svg width="26" height="26" fill="none" stroke="#fff" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+          <h3>Upper East Side Based</h3>
+          <p>Conveniently located at 128 E 84th St, serving clients across Manhattan and NYC.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div style="max-width:860px;margin:0 auto">
+        <p class="section-label">The Art of Balayage</p>
+        <h2 class="section-title">Premier Balayage Hair Color Services in NYC</h2>
+        <p>Welcome to Honey Bliss Salon, a premier hair salon located in the heart of Upper East Side, Manhattan, NY. Our salon is dedicated to providing the best balayage hair color services in the city. We specialize in creating stunning balayage hair styles, including ombre balayage, sunkissed balayage, and more, all designed to complement your unique features and enhance your natural beauty.</p>
+        <p style="margin-top:16px">Our talented and experienced balayage specialists have a keen eye for detail, using the latest techniques and high-quality products to create beautiful and natural-looking balayage hair color. Whether you're looking for a subtle, sun-kissed look or a more dramatic transformation, we'll work with you to create a personalized balayage hair style that suits your individual needs and preferences.</p>
+        <p style="margin-top:16px">At Honey Bliss Salon, we understand that balayage is an art form, and that's why we've dedicated ourselves to mastering it. Our salon is known for being a true balayage salon, and we're committed to delivering the best possible results for our clients. With years of experience, we've become the go-to balayage specialists in Upper East Side, Manhattan, NY.</p>
+        <p style="margin-top:16px">We pride ourselves on providing exceptional customer service, and we'll work closely with you to ensure that you leave our salon feeling happy, confident, and beautiful.</p>
+        <div style="margin-top:32px;display:flex;gap:14px;flex-wrap:wrap">
+          <button class="btn-primary" onclick="showPage('contact')">Book Your Appointment</button>
+          <button class="btn-outline" style="color:var(--navy);border-color:var(--navy)" onclick="showPage('services')">View All Services</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <p class="section-label">Our Work</p>
+      <h2 class="section-title">Inspired Hair. Timeless Beauty.</h2>
+      <p class="section-sub">Explore our gallery and discover the signature looks of Honey Bliss Salon NYC.</p>
+      <div class="gallery-grid">
+        <img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_1_hair_salon_new_york.jpg" alt="Honey Bliss Salon balayage hair look 1" loading="lazy"/>
+        <img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_2_hair_salon_new_york.jpg" alt="Honey Bliss Salon balayage hair look 2" loading="lazy"/>
+        <img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_3_hair_salon_new_york.jpg" alt="Honey Bliss Salon balayage hair look 3" loading="lazy"/>
+        <img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_4_hair_salon_new_york.jpg" alt="Honey Bliss Salon balayage hair look 4" loading="lazy"/>
+        <img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_5_hair_salon_new_york.jpg" alt="Honey Bliss Salon balayage hair look 5" loading="lazy"/>
+        <img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_6_hair_salon_new_york.jpg" alt="Honey Bliss Salon balayage hair look 6" loading="lazy"/>
+        <img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_7_hair_salon_new_york.jpg" alt="Honey Bliss Salon balayage hair look 7" loading="lazy"/>
+        <img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_8_hair_salon_new_york.jpg" alt="Honey Bliss Salon balayage hair look 8" loading="lazy"/>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <p class="section-label">Client Love</p>
+      <h2 class="section-title">Honey Bliss Salon Reviews</h2>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-top"><img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_2_hair_salon_new_york.jpg" alt="Emily Johnson"/><div><strong>Emily Johnson</strong><div class="stars">★★★★★</div></div></div>
+          <p>I've been coming to this salon for a while now and Jess never disappoints. She always knows exactly what will work best for my hair and makes it look fresh and stylish every time.</p>
+        </div>
+        <div class="review-card">
+          <div class="review-top"><img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_5_hair_salon_new_york.jpg" alt="Olivia Thompson"/><div><strong>Olivia Thompson</strong><div class="stars">★★★★★</div></div></div>
+          <p>I came in with damaged hair from a previous coloring and Cesur completely saved it. He carefully corrected the color and made my hair look healthy and beautiful again.</p>
+        </div>
+        <div class="review-card">
+          <div class="review-top"><img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_4_hair_salon_new_york.jpg" alt="Sarah Miller"/><div><strong>Sarah Miller</strong><div class="stars">★★★★★</div></div></div>
+          <p>I went to Genta for a special event and she did an amazing job with my hair. The style lasted all day and I received so many compliments.</p>
+        </div>
+        <div class="review-card">
+          <div class="review-top"><img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_7_hair_salon_new_york.jpg" alt="Jane Wahlig"/><div><strong>Jane Wahlig</strong><div class="stars">★★★★★</div></div></div>
+          <p>I had a wonderful experience with Edi at Honeybliss! I came in for an air touch balayage and haircut and he nailed it. My color came out bright, dimensional and natural.</p>
+        </div>
+        <div class="review-card">
+          <div class="review-top"><img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_8_hair_salon_new_york.jpg" alt="Sara AlBaker"/><div><strong>Sara AlBaker</strong><div class="stars">★★★★★</div></div></div>
+          <p>Absolutely loved my experience! I came in for a balayage and haircut with Seko, and the results were amazing. The whole salon has a warm and positive vibe.</p>
+        </div>
+        <div class="review-card">
+          <div class="review-top"><img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_6_hair_salon_new_york.jpg" alt="Chloe Colman"/><div><strong>Chloe Colman</strong><div class="stars">★★★★★</div></div></div>
+          <p>This was my first time at this salon. Kadir did an amazing job on my hair. I have always been blonde but she took it to the next level!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-banner">
+    <h2>Ready for Your Next Hair Moment?</h2>
+    <p>Book your appointment today and experience the magic of balayage hair color at Honey Bliss Salon.</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+      <a href="tel:+19292141826" class="btn-primary" style="display:inline-block">Call 929-214-1826</a>
+      <button class="btn-outline" onclick="showPage('contact')">Book Online</button>
+    </div>
+  </div>
+
+</div><!-- /home -->
+
+
+<!-- ABOUT -->
+<div id="page-about" class="page">
+
+  <section class="section">
+    <div class="container">
+      <p class="section-label">Our Story</p>
+      <h1 class="section-title">About Honey Bliss Salon</h1>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>Honey Bliss Salon is located at 128 E 84th St in the heart of Upper East Side, Manhattan, New York. Our salon is dedicated to providing the best balayage hair color services in the city, crafted by talented and experienced colorists.</p>
+          <p style="margin-top:14px">Balayage is an art form, and that's why we've dedicated ourselves to mastering it. Our stylists have a keen eye for detail, using the latest techniques and high-quality products to create beautiful, natural-looking results, from subtle sun-kissed glows to dramatic transformations.</p>
+          <p style="margin-top:14px">We pride ourselves on exceptional customer service, working closely with every client to ensure they leave our salon feeling happy, confident, and beautiful.</p>
+          <div class="stats-row">
+            <div class="stat"><div class="stat-num">NYC</div><div class="stat-label">Upper East Side</div></div>
+            <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Balayage Focus</div></div>
+            <div class="stat"><div class="stat-num">7AM-10PM</div><div class="stat-label">Open Daily</div></div>
+          </div>
+        </div>
+        <div class="about-img">
+          <img src="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_3_hair_salon_new_york.jpg" alt="Honey Bliss Salon Interior" loading="lazy"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container" style="max-width:860px;margin:0 auto">
+      <p class="section-label">Our Values</p>
+      <h2 class="section-title">What Drives Our Salon</h2>
+      <p>At Honey Bliss Salon, artistry and attention to detail guide every appointment. We understand that great balayage requires patience, skill, and a genuine understanding of each client's hair and goals.</p>
+      <p style="margin-top:14px">Our consultations are thorough. We evaluate your hair condition, discuss the look you're hoping to achieve, and recommend the technique, whether classic balayage, ombre balayage, or air touch, that will deliver the best results for you.</p>
+      <p style="margin-top:14px">Our stylists are experienced across the full spectrum of hair services, including highlights, color correction, keratin treatments, extensions, and precision haircuts, all delivered with a luxury salon experience.</p>
+      <p style="margin-top:14px">We are proud to serve clients throughout the Upper East Side and the greater New York City area, bringing warmth, expertise, and genuine care to every visit.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <p class="section-label">Common Questions</p>
+      <h2 class="section-title" style="text-align:center">Frequently Asked Questions</h2>
+      <p class="section-sub" style="text-align:center;margin-left:auto;margin-right:auto">Everything you need to know about balayage and color services at Honey Bliss Salon.</p>
+      <div class="faq-list">
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">What is balayage?<svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div>
+          <div class="faq-a">Balayage is a hand-painted hair coloring technique that creates a soft, natural, sun-kissed look with seamless graduation from roots to ends.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">How long does balayage take?<svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div>
+          <div class="faq-a">A full balayage service typically takes between two and four hours depending on hair length, density, and the complexity of the desired look.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">How often should I touch up my balayage?<svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div>
+          <div class="faq-a">Balayage is designed to grow out naturally, so most clients only need a touch up every three to four months.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">Do you offer color correction?<svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div>
+          <div class="faq-a">Yes. Our colorists specialize in correcting damaged or uneven color from previous services and restoring healthy, natural-looking results.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">Where is Honey Bliss Salon located?<svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div>
+          <div class="faq-a">Our salon is located at 128 E 84th St, New York, NY 10028, in the Upper East Side of Manhattan, and we are open Monday through Sunday, 7am to 10pm.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-banner">
+    <h2>Have More Questions? We're Happy to Help.</h2>
+    <p>Reach out to our Upper East Side team today and book your balayage consultation.</p>
+    <button class="btn-primary" onclick="showPage('contact')">Contact Us</button>
+  </div>
+
+</div><!-- /about -->
+
+
+<!-- SERVICES -->
+<div id="page-services" class="page">
+
+  <section class="section" style="padding-bottom:32px">
+    <div class="container">
+      <p class="section-label">What We Offer</p>
+      <h1 class="section-title">Our Hair Color & Styling Services</h1>
+      <p class="section-sub">Honey Bliss Salon provides balayage, highlights, color correction, and full hair care services for clients throughout Upper East Side and New York City.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="services-grid">
+
+        <div class="service-card">
+          <img class="service-img" src="https://www.honeyblisssalon.com/wp-content/uploads/2025/12/Balayage-removebg-preview.png" alt="Balayage Hair Color NYC" loading="lazy" style="background:#fdf6ec"/>
+          <div class="service-body">
+            <h3>Balayage</h3>
+            <p>Embrace the beauty of softly blended hues that mimic the sun's gentle touch. Our hand-painted balayage technique elevates your hair and creates a natural, sun-drenched glow that grows out seamlessly over time.</p>
+            <button class="btn-cta" onclick="showPage('contact')">Book Balayage</button>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <img class="service-img" src="https://www.honeyblisssalon.com/wp-content/uploads/2025/12/highlights-removebg-preview.png" alt="Highlights NYC" loading="lazy" style="background:#fdf6ec"/>
+          <div class="service-body">
+            <h3>Highlights</h3>
+            <p>Illuminate your hair with our precision highlights services. Our skilled technicians artfully weave dimension and brightness into your locks, creating a sun-kissed, natural glow.</p>
+            <button class="btn-cta" onclick="showPage('contact')">Book Highlights</button>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <img class="service-img" src="https://www.honeyblisssalon.com/wp-content/uploads/2025/12/air2-removebg-preview.png" alt="Air Touch Balayage NYC" loading="lazy" style="background:#fdf6ec"/>
+          <div class="service-body">
+            <h3>Air Touch</h3>
+            <p>Revitalize your hair with our Air Touch services, where precision meets creativity for a truly personalized and dynamic look. Let our skilled stylists take your color to the next level.</p>
+            <button class="btn-cta" onclick="showPage('contact')">Book Air Touch</button>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <img class="service-img" src="https://www.honeyblisssalon.com/wp-content/uploads/2025/12/air-removebg-preview.png" alt="Hair Extensions NYC" loading="lazy" style="background:#fdf6ec"/>
+          <div class="service-body">
+            <h3>Extensions</h3>
+            <p>Transform your style with a personalized haircut and premium extensions, crafted for natural volume and flawless blending. Perfect for enhancing length and adding effortless elegance.</p>
+            <button class="btn-cta" onclick="showPage('contact')">Book Extensions</button>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <img class="service-img" src="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_5_hair_salon_new_york.jpg" alt="Color Correction NYC" loading="lazy"/>
+          <div class="service-body">
+            <h3>Color Correction</h3>
+            <p>Our colorists specialize in correcting damaged or uneven prior color, restoring health, dimension, and a natural-looking finish so you can love your hair again.</p>
+            <button class="btn-cta" onclick="showPage('contact')">Get Evaluated</button>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <img class="service-img" src="https://www.honeyblisssalon.com/wp-content/uploads/2025/11/honeybliss_6_hair_salon_new_york.jpg" alt="Keratin Treatment and Haircut NYC" loading="lazy"/>
+          <div class="service-body">
+            <h3>Keratin Treatments, Cuts & Gloss</h3>
+            <p>From keratin smoothing treatments to precision haircuts, blowout styling, and gloss and toner services, we round out your balayage with a complete, polished look.</p>
+            <button class="btn-cta" onclick="showPage('contact')">Get a Free Quote</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-banner">
+    <h2>Not Sure Which Service Is Right for You?</h2>
+    <p>Our stylists are ready to recommend the perfect balayage, highlight, or color service for your hair.</p>
+    <button class="btn-primary" onclick="showPage('contact')">Book a Free Consultation</button>
+  </div>
+
+</div><!-- /services -->
+
+
+<!-- CONTACT -->
+<div id="page-contact" class="page">
+
+  <section class="section" style="padding-bottom:32px">
+    <div class="container">
+      <p class="section-label">Get in Touch</p>
+      <h1 class="section-title">Contact Honey Bliss Salon</h1>
+      <p class="section-sub">We serve Upper East Side, Manhattan and the greater New York City area. Reach out today to book your balayage appointment.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" style="padding-top:0">
+    <div class="container">
+      <div class="contact-grid">
+
+        <div class="contact-form">
+          <h3>Send Us a Message</h3>
+          <div class="form-row">
+            <div class="form-group"><label for="fname">First Name</label><input type="text" id="fname" name="fname" placeholder="Your first name"/></div>
+            <div class="form-group"><label for="lname">Last Name</label><input type="text" id="lname" name="lname" placeholder="Your last name"/></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label for="email">Email Address</label><input type="email" id="email" name="email" placeholder="you@example.com"/></div>
+            <div class="form-group"><label for="phone">Phone Number</label><input type="tel" id="phone" name="phone" placeholder="(929) 000-0000"/></div>
+          </div>
+          <div class="form-group">
+            <label for="service">Service of Interest</label>
+            <select id="service" name="service">
+              <option value="">Select a service</option>
+              <option>Balayage</option>
+              <option>Highlights</option>
+              <option>Air Touch</option>
+              <option>Extensions</option>
+              <option>Color Correction</option>
+              <option>Keratin Treatment</option>
+              <option>Haircut and Style</option>
+              <option>Not Sure / Need Advice</option>
+            </select>
+          </div>
+          <div class="form-group"><label for="address">Preferred Stylist (optional)</label><input type="text" id="address" name="address" placeholder="e.g. Jess, Cesur, Genta, Edi, Seko, Kadir"/></div>
+          <div class="form-group"><label for="message">Tell Us About Your Hair Goals</label><textarea id="message" name="message" placeholder="Describe your current hair color, length, and the look you're hoping to achieve..."></textarea></div>
+          <button class="btn-submit" type="button" onclick="handleSubmit()">Send Message</button>
+          <p id="form-success" style="display:none;margin-top:14px;color:var(--teal);font-weight:700;font-size:.97rem">Thank you! We will be in touch within 1 business day.</p>
+        </div>
+
+        <div class="contact-info">
+          <h3>Contact Information</h3>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon"><svg width="20" height="20" fill="none" stroke="#fff" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div class="contact-detail-text"><strong>Address</strong><span>128 E 84th St, New York, NY 10028</span></div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon"><svg width="20" height="20" fill="none" stroke="#fff" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.81 19.79 19.79 0 01.18 2.18 2 2 0 012.18 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.18 6.18l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+            <div class="contact-detail-text"><strong>Phone</strong><a href="tel:+19292141826">929-214-1826</a></div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon"><svg width="20" height="20" fill="none" stroke="#fff" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+            <div class="contact-detail-text"><strong>Business Hours</strong><span>Mon-Sun: 7 am - 10 pm</span></div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon"><svg width="20" height="20" fill="none" stroke="#fff" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 7l10 6 10-6"/></svg></div>
+            <div class="contact-detail-text"><strong>Payment Methods</strong><span>Cash, Check, All Credit Cards</span></div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon"><svg width="20" height="20" fill="none" stroke="#fff" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/></svg></div>
+            <div class="contact-detail-text"><strong>Website</strong><a href="http://www.honeyblisssalon.com/" target="_blank" rel="noopener">honeyblisssalon.com</a></div>
+          </div>
+
+          <div class="map-wrap">
+            <iframe src="https://www.google.com/maps?ll=40.777205,-73.957418&z=15&t=m&hl=en&gl=US&mapclient=embed&cid=3424575626295117404&output=embed" width="600" height="300" style="border:0;width:100%;height:300px" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Honey Bliss Salon Location Map"></iframe>
+          </div>
+        </div>
+
+      </div>
+
+      <div style="max-width:860px;margin:56px auto 0">
+        <p class="section-label">Service Area</p>
+        <h2 class="section-title">Serving Upper East Side and the Greater NYC Area</h2>
+        <p>Honey Bliss Salon is based at 128 E 84th St in New York, NY 10028, in the heart of the Upper East Side, Manhattan. From here, our stylists serve clients across all five boroughs of New York City and the surrounding metro area.</p>
+        <p style="margin-top:14px">Whether you're looking for a subtle, sun-kissed balayage, a full color correction, or simply want to refresh your look with highlights or a keratin treatment, our team brings the same level of skill and warmth to every appointment.</p>
+        <p style="margin-top:14px">Our consultations are thorough and informative. We take the time to assess your hair, listen to your goals, and recommend the technique that will deliver the results you're looking for. There is no pressure and no obligation, just honest, expert advice.</p>
+        <p style="margin-top:14px">Call us at <a href="tel:+19292141826" style="color:var(--navy);font-weight:700">929-214-1826</a> or fill out the form above to get started. We look forward to creating your next hair moment.</p>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /contact -->
+
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <img src="https://hosting.photobucket.com/bd50ea17-3fa8-46d4-93ac-fe508a7a9206/14a44396-fe04-4fac-9878-a549da974da0.jpg?width=200&height=200&fit=bounds&agent-check=true" alt="Honey Bliss Salon Logo"/>
+        </div>
+        <p class="footer-desc">Upper East Side's trusted salon for balayage hair color, highlights, color correction, and full hair care services throughout NYC.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#home" onclick="showPage('home')">Home</a></li>
+          <li><a href="#about" onclick="showPage('about')">About Us</a></li>
+          <li><a href="#services" onclick="showPage('services')">Services</a></li>
+          <li><a href="#contact" onclick="showPage('contact')">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services" onclick="showPage('services')">Balayage</a></li>
+          <li><a href="#services" onclick="showPage('services')">Highlights</a></li>
+          <li><a href="#services" onclick="showPage('services')">Air Touch</a></li>
+          <li><a href="#services" onclick="showPage('services')">Extensions</a></li>
+          <li><a href="#services" onclick="showPage('services')">Color Correction</a></li>
+          <li><a href="#services" onclick="showPage('services')">Keratin Treatment</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <div class="footer-contact-item"><svg width="16" height="16" fill="none" stroke="#d8b789" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span>128 E 84th St, New York, NY 10028</span></div>
+        <div class="footer-contact-item"><svg width="16" height="16" fill="none" stroke="#d8b789" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.81 19.79 19.79 0 01.18 2.18 2 2 0 012.18 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.18 6.18l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg><a href="tel:+19292141826">929-214-1826</a></div>
+        <div class="footer-contact-item"><svg width="16" height="16" fill="none" stroke="#d8b789" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/></svg><a href="http://www.honeyblisssalon.com/" target="_blank" rel="noopener">honeyblisssalon.com</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Copyright 2026 Honey Bliss Salon. All rights reserved.</p>
+      <p>128 E 84th St, New York, NY 10028</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+function showPage(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.nav-link').forEach(a=>a.classList.remove('active'));
+  document.getElementById('page-'+id).classList.add('active');
+  const link=document.querySelector('.nav-link[href="#'+id+'"]');
+  if(link)link.classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+  document.getElementById('mainNav').classList.remove('open');
+}
+document.getElementById('hamburger').addEventListener('click',function(){
+  document.getElementById('mainNav').classList.toggle('open');
+});
+function toggleFaq(el){
+  const item=el.closest('.faq-item');
+  item.classList.toggle('open');
+}
+function handleSubmit(){
+  const fields=['fname','lname','email','phone','message'];
+  let valid=true;
+  fields.forEach(f=>{
+    const el=document.getElementById(f);
+    if(el&&!el.value.trim()){valid=false;el.style.borderColor='#c0392b';}
+    else if(el){el.style.borderColor='var(--mid)';}
+  });
+  if(!valid){alert('Please fill in all required fields.');return;}
+  document.getElementById('form-success').style.display='block';
+  fields.forEach(f=>{const el=document.getElementById(f);if(el)el.value='';});
+  const sel=document.getElementById('service');
+  if(sel)sel.value='';
+  const addr=document.getElementById('address');
+  if(addr)addr.value='';
+}
+(function(){
+  const hash=window.location.hash.replace('#','');
+  const pages=['home','about','services','contact'];
+  if(pages.includes(hash))showPage(hash);
+})();
+</script>
+</body>
+</html>
